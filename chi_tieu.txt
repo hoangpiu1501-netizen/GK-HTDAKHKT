@@ -1,0 +1,6 @@
+DANH SÁCH CHI TIÊU
+keo - 1000.0 VND
+banh - 2000.0 VND
+
+Tổng tiền: 3000.0 VND
+Món đắt nhất: banh - 2000.0 VND
